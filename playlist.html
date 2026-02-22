@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Playlist · Tsukimi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Tsukimi</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
+        <li><a href="playlist.html" class="active">Playlist</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-island" id="mobileIsland">
+      <button class="island-close" id="islandClose">✕</button>
+      <ul class="island-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="pl-hero">
+    <div class="pl-hero-bg"></div>
+    <span class="pl-hero-kanji" aria-hidden="true">音</span>
+    <div class="pl-hero-content">
+      <p class="hero-pre">· La música del restaurante ·</p>
+      <h1 class="hero-title">Playlist</h1>
+      <p class="hero-subtitle">プレイリスト</p>
+      <p class="pl-hero-desc">Canciones que suenan en Tsukimi. Seleccionadas por Kenji y Aiko Nakamura.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ CARDS GRID ═══════════ -->
+  <section class="pl-section">
+    <div class="pl-grid">
+
+      <!-- Card 1 -->
+      <div class="pl-card" style="--card-bg:#8B8D7A; --card-text:#f0ece4;">
+        <div class="pl-cover">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&q=80&fit=crop" alt="cover" />
+          <div class="pl-cover-kanji">音楽</div>
+        </div>
+        <div class="pl-info">
+          <div class="pl-heart">♡</div>
+          <p class="pl-song">La Vie en Rose</p>
+          <p class="pl-song-jp">バラ色の人生</p>
+          <p class="pl-artist">Édith Piaf</p>
+        </div>
+        <div class="pl-bar">
+          <div class="pl-progress"><div class="pl-fill" style="width:38%"></div></div>
+          <div class="pl-times"><span>1:24</span><span>3:41</span></div>
+        </div>
+        <div class="pl-controls">
+          <button class="pl-btn pl-prev">&#9664;&#9664;</button>
+          <button class="pl-btn pl-play">&#9646;&#9646;</button>
+          <button class="pl-btn pl-next">&#9654;&#9654;</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="pl-card" style="--card-bg:#6B8FA3; --card-text:#f0ece4;">
+        <div class="pl-cover">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=400&q=80&fit=crop" alt="cover" />
+          <div class="pl-cover-kanji">静寂</div>
+        </div>
+        <div class="pl-info">
+          <div class="pl-heart">♡</div>
+          <p class="pl-song">Clair de Lune</p>
+          <p class="pl-song-jp">月の光</p>
+          <p class="pl-artist">Claude Debussy</p>
+        </div>
+        <div class="pl-bar">
+          <div class="pl-progress"><div class="pl-fill" style="width:61%"></div></div>
+          <div class="pl-times"><span>3:02</span><span>4:59</span></div>
+        </div>
+        <div class="pl-controls">
+          <button class="pl-btn pl-prev">&#9664;&#9664;</button>
+          <button class="pl-btn pl-play pl-playing">&#9646;&#9646;</button>
+          <button class="pl-btn pl-next">&#9654;&#9654;</button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="pl-card" style="--card-bg:#C4874A; --card-text:#f0ece4;">
+        <div class="pl-cover">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400&q=80&fit=crop" alt="cover" />
+          <div class="pl-cover-kanji">夜想</div>
+        </div>
+        <div class="pl-info">
+          <div class="pl-heart">♥</div>
+          <p class="pl-song">Autumn Leaves</p>
+          <p class="pl-song-jp">枯れ葉</p>
+          <p class="pl-artist">Bill Evans Trio</p>
+        </div>
+        <div class="pl-bar">
+          <div class="pl-progress"><div class="pl-fill" style="width:22%"></div></div>
+          <div class="pl-times"><span>0:58</span><span>4:18</span></div>
+        </div>
+        <div class="pl-controls">
+          <button class="pl-btn pl-prev">&#9664;&#9664;</button>
+          <button class="pl-btn pl-play">&#9646;&#9646;</button>
+          <button class="pl-btn pl-next">&#9654;&#9654;</button>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="pl-card" style="--card-bg:#4A6741; --card-text:#f0ece4;">
+        <div class="pl-cover">
+          <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400&q=80&fit=crop" alt="cover" />
+          <div class="pl-cover-kanji">竹林</div>
+        </div>
+        <div class="pl-info">
+          <div class="pl-heart">♡</div>
+          <p class="pl-song">Gymnopédie No. 1</p>
+          <p class="pl-song-jp">ジムノペディ第1番</p>
+          <p class="pl-artist">Erik Satie</p>
+        </div>
+        <div class="pl-bar">
+          <div class="pl-progress"><div class="pl-fill" style="width:77%"></div></div>
+          <div class="pl-times"><span>2:31</span><span>3:16</span></div>
+        </div>
+        <div class="pl-controls">
+          <button class="pl-btn pl-prev">&#9664;&#9664;</button>
+          <button class="pl-btn pl-play">&#9646;&#9646;</button>
+          <button class="pl-btn pl-next">&#9654;&#9654;</button>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="pl-card" style="--card-bg:#5C5C6E; --card-text:#f0ece4;">
+        <div class="pl-cover">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=400&q=80&fit=crop" alt="cover" />
+          <div class="pl-cover-kanji">都市</div>
+        </div>
+        <div class="pl-info">
+          <div class="pl-heart">♥</div>
+          <p class="pl-song">Arabesque No. 1</p>
+          <p class="pl-song-jp">アラベスク第1番</p>
+          <p class="pl-artist">Claude Debussy</p>
+        </div>
+        <div class="pl-bar">
+          <div class="pl-progress"><div class="pl-fill" style="width:45%"></div></div>
+          <div class="pl-times"><span>1:58</span><span>4:22</span></div>
+        </div>
+        <div class="pl-controls">
+          <button class="pl-btn pl-prev">&#9664;&#9664;</button>
+          <button class="pl-btn pl-play">&#9646;&#9646;</button>
+          <button class="pl-btn pl-next">&#9654;&#9654;</button>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="pl-card" style="--card-bg:#B05C5C; --card-text:#f0ece4;">
+        <div class="pl-cover">
+          <img src="https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?w=400&q=80&fit=crop" alt="cover" />
+          <div class="pl-cover-kanji">月夜</div>
+        </div>
+        <div class="pl-info">
+          <div class="pl-heart">♥</div>
+          <p class="pl-song">Misty</p>
+          <p class="pl-song-jp">霧の中</p>
+          <p class="pl-artist">Erroll Garner</p>
+        </div>
+        <div class="pl-bar">
+          <div class="pl-progress"><div class="pl-fill" style="width:55%"></div></div>
+          <div class="pl-times"><span>2:14</span><span>4:05</span></div>
+        </div>
+        <div class="pl-controls">
+          <button class="pl-btn pl-prev">&#9664;&#9664;</button>
+          <button class="pl-btn pl-play">&#9646;&#9646;</button>
+          <button class="pl-btn pl-next">&#9654;&#9654;</button>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="pl-card" style="--card-bg:#7A6550; --card-text:#f0ece4;">
+        <div class="pl-cover">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80&fit=crop" alt="cover" />
+          <div class="pl-cover-kanji">茶道</div>
+        </div>
+        <div class="pl-info">
+          <div class="pl-heart">♡</div>
+          <p class="pl-song">Take Five</p>
+          <p class="pl-song-jp">テイク・ファイブ</p>
+          <p class="pl-artist">Dave Brubeck</p>
+        </div>
+        <div class="pl-bar">
+          <div class="pl-progress"><div class="pl-fill" style="width:30%"></div></div>
+          <div class="pl-times"><span>1:33</span><span>5:24</span></div>
+        </div>
+        <div class="pl-controls">
+          <button class="pl-btn pl-prev">&#9664;&#9664;</button>
+          <button class="pl-btn pl-play">&#9646;&#9646;</button>
+          <button class="pl-btn pl-next">&#9654;&#9654;</button>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="pl-card" style="--card-bg:#4E7D8A; --card-text:#f0ece4;">
+        <div class="pl-cover">
+          <img src="https://images.unsplash.com/photo-1504898770365-14faca6a7320?w=400&q=80&fit=crop" alt="cover" />
+          <div class="pl-cover-kanji">波音</div>
+        </div>
+        <div class="pl-info">
+          <div class="pl-heart">♡</div>
+          <p class="pl-song">Blue in Green</p>
+          <p class="pl-song-jp">緑の中の青</p>
+          <p class="pl-artist">Miles Davis</p>
+        </div>
+        <div class="pl-bar">
+          <div class="pl-progress"><div class="pl-fill" style="width:68%"></div></div>
+          <div class="pl-times"><span>3:26</span><span>5:01</span></div>
+        </div>
+        <div class="pl-controls">
+          <button class="pl-btn pl-prev">&#9664;&#9664;</button>
+          <button class="pl-btn pl-play">&#9646;&#9646;</button>
+          <button class="pl-btn pl-next">&#9654;&#9654;</button>
+        </div>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="pl-card" style="--card-bg:#9B8A3E; --card-text:#f0ece4;">
+        <div class="pl-cover">
+          <img src="https://images.unsplash.com/photo-1533139502658-0198f920d8e8?w=400&q=80&fit=crop" alt="cover" />
+          <div class="pl-cover-kanji">黄金</div>
+        </div>
+        <div class="pl-info">
+          <div class="pl-heart">♥</div>
+          <p class="pl-song">So What</p>
+          <p class="pl-song-jp">それが何</p>
+          <p class="pl-artist">Miles Davis</p>
+        </div>
+        <div class="pl-bar">
+          <div class="pl-progress"><div class="pl-fill" style="width:14%"></div></div>
+          <div class="pl-times"><span>0:43</span><span>9:22</span></div>
+        </div>
+        <div class="pl-controls">
+          <button class="pl-btn pl-prev">&#9664;&#9664;</button>
+          <button class="pl-btn pl-play">&#9646;&#9646;</button>
+          <button class="pl-btn pl-next">&#9654;&#9654;</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Tsukimi</p>
+        <p class="footer-jp">月見</p>
+        <p class="footer-frase">"Donde la luna se refleja en el arroz."</p>
+      </div>
+      <div class="footer-links">
+        <p class="footer-links-title">Navegación</p>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="prensa.html">Prensa</a></li>
+          <li><a href="playlist.html">Playlist</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-links-title">Encuéntranos</p>
+        <p>Calle Sakura #47, Centro</p>
+        <p>Lun–Dom: 12:00 – 23:00</p>
+        <p>+57 310 000 0000</p>
+        <div class="footer-socials">
+          <a href="#">IG</a>
+          <a href="#">TK</a>
+          <a href="#">FB</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Tsukimi · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

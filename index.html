@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tsukimi · Sushi Auténtico</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Noto Serif JP para el estilo oriental -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Tsukimi</a>
+
+      <!-- Desktop links -->
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Floating island mobile menu -->
+    <div class="mobile-island" id="mobileIsland">
+      <button class="island-close" id="islandClose">✕</button>
+      <ul class="island-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-bg"></div>
+
+    <!-- Decorative kanji -->
+    <span class="hero-kanji" aria-hidden="true">月</span>
+
+    <div class="hero-content">
+      <p class="hero-pre">· Desde Tokio hasta tu mesa ·</p>
+      <h1 class="hero-title">Tsukimi</h1>
+      <p class="hero-subtitle">月見</p>
+      <p class="hero-desc">
+        Sushi artesanal preparado por manos que crecieron entre mercados de pescado en Osaka.<br>
+        Una experiencia donde cada pieza cuenta una historia.
+      </p>
+      <div class="hero-cta">
+        <a href="menu.html" class="btn-primary">
+          Ver Menú
+          <span class="btn-jp">メニューを見る</span>
+        </a>
+        <a href="contacto.html" class="btn-secondary">
+          Reservar Mesa
+          <span class="btn-jp">テーブルを予約</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ HISTORIA ═══════════════════ -->
+  <section class="section historia">
+    <div class="section-inner">
+      <div class="historia-text">
+        <span class="section-label">Nuestra Historia</span>
+        <h2>Dos cocineros,<br>una obsesión</h2>
+        <p>
+          Kenji y Aiko Nakamura llegaron desde Osaka con una maleta llena de recetas familiares y el sueño de compartir la verdadera esencia del sushi japonés. 
+          No el sushi de restaurantes de lujo con nombres anglosajones — sino el que se come de pie en un bar de Dotonbori a las 11 de la noche.
+        </p>
+        <p>
+          Abrieron Tsukimi en un local pequeño en el centro de la ciudad. La fila en la puerta comenzó desde la primera semana. Hoy, dos años después, 
+          siguen cocinando ellos mismos cada pieza — sin atajos, sin congelados, sin concesiones.
+        </p>
+        <a href="menu.html" class="link-arrow">Conoce el menú →</a>
+      </div>
+      <div class="historia-visual">
+        <div class="historia-card">
+          <div class="historia-img-placeholder">
+            <span class="big-kanji">魚</span>
+            <p>Pescado fresco cada mañana</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ HIGHLIGHTS ═══════════════════ -->
+  <section class="section highlights">
+    <div class="highlights-grid">
+      <div class="highlight-item">
+        <h3>Ingredientes auténticos</h3>
+        <p>Arroz importado de Niigata, nori de Aichi, wasabi fresco. Nada de sustitutos.</p>
+      </div>
+      <div class="highlight-item">
+        <h3>Sake & Matcha</h3>
+        <p>Maridaje cuidado con sake artesanal y ceremonias de té al final de la noche.</p>
+      </div>
+      <div class="highlight-item">
+        <h3>Ambiente curado</h3>
+        <p>Cada visita tiene su propia banda sonora. Música seleccionada por la familia Nakamura.</p>
+      </div>
+      <div class="highlight-item">
+        <h3>Reconocidos por la prensa</h3>
+        <p>Mencionados en revistas gastronómicas como uno de los mejores del año.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ QUOTE ═══════════════════ -->
+  <section class="section quote-section">
+    <div class="quote-inner">
+      <blockquote>
+        "El sushi de Tsukimi no es comida rápida. Es una pausa. Un momento."
+      </blockquote>
+      <cite>— Revista Gourmet Urbano, 2024</cite>
+      <a href="prensa.html" class="link-arrow light">Leer más en Prensa →</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Tsukimi</p>
+        <p class="footer-jp">月見</p>
+        <p class="footer-frase">"Donde la luna se refleja en el arroz."</p>
+      </div>
+
+      <div class="footer-links">
+        <p class="footer-links-title">Navegación</p>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="prensa.html">Prensa</a></li>
+          <li><a href="playlist.html">Playlist</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <p class="footer-links-title">Encuéntranos</p>
+        <p>Calle Sakura #47, Centro</p>
+        <p>Lun–Dom: 12:00 – 23:00</p>
+        <p>+57 310 000 0000</p>
+        <div class="footer-socials">
+          <a href="#">IG</a>
+          <a href="#">TK</a>
+          <a href="#">FB</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Tsukimi · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto · Tsukimi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Tsukimi</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-island" id="mobileIsland">
+      <button class="island-close" id="islandClose">✕</button>
+      <ul class="island-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="ct-hero">
+    <div class="ct-hero-bg"></div>
+    <span class="ct-hero-kanji" aria-hidden="true">縁</span>
+    <div class="ct-hero-content">
+      <p class="hero-pre">· Estamos para atenderte ·</p>
+      <h1 class="hero-title">Contacto</h1>
+      <p class="hero-subtitle">お問い合わせ</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ MAIN CONTENT ═══════════ -->
+  <div class="ct-main">
+
+    <!-- LEFT: Info + Map placeholder -->
+    <div class="ct-left">
+
+      <div class="ct-block">
+        <span class="ct-label">Ubicación</span>
+        <span class="ct-label-jp">場所</span>
+        <p class="ct-value">Calle Sakura #47</p>
+        <p class="ct-sub">Centro Histórico, Barranquilla</p>
+      </div>
+
+      <div class="ct-block">
+        <span class="ct-label">Horarios</span>
+        <span class="ct-label-jp">営業時間</span>
+        <div class="ct-hours">
+          <div class="ct-hours-row">
+            <span>Lun – Vie</span>
+            <span class="ct-hours-dot"></span>
+            <span>12:00 – 23:00</span>
+          </div>
+          <div class="ct-hours-row">
+            <span>Sáb – Dom</span>
+            <span class="ct-hours-dot"></span>
+            <span>11:00 – 23:30</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ct-block">
+        <span class="ct-label">Teléfono</span>
+        <span class="ct-label-jp">電話</span>
+        <a href="tel:+573100000000" class="ct-value ct-link">+57 310 000 0000</a>
+      </div>
+
+      <div class="ct-block">
+        <span class="ct-label">Correo</span>
+        <span class="ct-label-jp">メール</span>
+        <a href="mailto:hola@tsukimi.co" class="ct-value ct-link">hola@tsukimi.co</a>
+      </div>
+
+      <div class="ct-block">
+        <span class="ct-label">Redes sociales</span>
+        <span class="ct-label-jp">ソーシャル</span>
+        <div class="ct-socials">
+          <a href="#" class="ct-social-btn">Instagram</a>
+          <a href="#" class="ct-social-btn">TikTok</a>
+          <a href="#" class="ct-social-btn">Facebook</a>
+        </div>
+      </div>
+
+      <!-- Map placeholder -->
+      <div class="ct-map">
+        <div class="ct-map-inner">
+          <span class="ct-map-kanji">地図</span>
+          <p class="ct-map-label">Calle Sakura #47 · Centro</p>
+          <p class="ct-map-sub">Google Maps próximamente</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: Reservation form -->
+    <div class="ct-right">
+      <div class="ct-form-header">
+        <span class="ct-label">Reserva tu mesa</span>
+        <span class="ct-label-jp">テーブルを予約する</span>
+        <p class="ct-form-desc">Completa el formulario y te confirmaremos tu reserva en menos de 24 horas.</p>
+      </div>
+
+      <div class="ct-form">
+
+        <div class="ct-field-group">
+          <div class="ct-field">
+            <label class="ct-field-label">
+              Nombre
+              <span class="ct-field-jp">お名前</span>
+            </label>
+            <input type="text" class="ct-input" placeholder="Tu nombre completo" />
+          </div>
+          <div class="ct-field">
+            <label class="ct-field-label">
+              Teléfono
+              <span class="ct-field-jp">電話番号</span>
+            </label>
+            <input type="tel" class="ct-input" placeholder="+57 300 000 0000" />
+          </div>
+        </div>
+
+        <div class="ct-field">
+          <label class="ct-field-label">
+            Correo electrónico
+            <span class="ct-field-jp">メールアドレス</span>
+          </label>
+          <input type="email" class="ct-input" placeholder="tu@correo.com" />
+        </div>
+
+        <div class="ct-field-group">
+          <div class="ct-field">
+            <label class="ct-field-label">
+              Fecha
+              <span class="ct-field-jp">日付</span>
+            </label>
+            <input type="date" class="ct-input" />
+          </div>
+          <div class="ct-field">
+            <label class="ct-field-label">
+              Hora
+              <span class="ct-field-jp">時間</span>
+            </label>
+            <input type="time" class="ct-input" min="12:00" max="22:30" />
+          </div>
+        </div>
+
+        <div class="ct-field">
+          <label class="ct-field-label">
+            Número de personas
+            <span class="ct-field-jp">人数</span>
+          </label>
+          <div class="ct-guests">
+            <button class="ct-guest-btn" id="guestMinus">−</button>
+            <span class="ct-guest-count" id="guestCount">2</span>
+            <button class="ct-guest-btn" id="guestPlus">+</button>
+            <span class="ct-guest-label">personas</span>
+          </div>
+        </div>
+
+        <div class="ct-field">
+          <label class="ct-field-label">
+            Ocasión especial
+            <span class="ct-field-jp">特別な機会</span>
+          </label>
+          <div class="ct-tags">
+            <button class="ct-tag-btn" data-tag="cumpleanos">Cumpleaños</button>
+            <button class="ct-tag-btn" data-tag="aniversario">Aniversario</button>
+            <button class="ct-tag-btn" data-tag="negocios">Negocios</button>
+            <button class="ct-tag-btn" data-tag="ninguna">Sin ocasión</button>
+          </div>
+        </div>
+
+        <div class="ct-field">
+          <label class="ct-field-label">
+            Notas adicionales
+            <span class="ct-field-jp">備考</span>
+          </label>
+          <textarea class="ct-input ct-textarea" placeholder="Alergias, peticiones especiales, mesa preferida…"></textarea>
+        </div>
+
+        <button class="ct-submit" id="ctSubmit">
+          <span class="ct-submit-main">Enviar reserva</span>
+          <span class="ct-submit-jp">予約を送る</span>
+        </button>
+
+      </div>
+
+      <!-- Success message (hidden by default) -->
+      <div class="ct-success" id="ctSuccess">
+        <span class="ct-success-kanji">ありがとう</span>
+        <p class="ct-success-title">¡Reserva recibida!</p>
+        <p class="ct-success-sub">Te confirmaremos tu mesa a la brevedad. Arigatou gozaimasu.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Tsukimi</p>
+        <p class="footer-jp">月見</p>
+        <p class="footer-frase">"Donde la luna se refleja en el arroz."</p>
+      </div>
+      <div class="footer-links">
+        <p class="footer-links-title">Navegación</p>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="prensa.html">Prensa</a></li>
+          <li><a href="playlist.html">Playlist</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-links-title">Encuéntranos</p>
+        <p>Calle Sakura #47, Centro</p>
+        <p>Lun–Dom: 12:00 – 23:00</p>
+        <p>+57 310 000 0000</p>
+        <div class="footer-socials">
+          <a href="#">IG</a>
+          <a href="#">TK</a>
+          <a href="#">FB</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Tsukimi · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

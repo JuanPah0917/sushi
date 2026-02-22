@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú · Tsukimi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Tsukimi</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html" class="active">Menú</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-island" id="mobileIsland">
+      <button class="island-close" id="islandClose">✕</button>
+      <ul class="island-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════ MENU HERO ═══════════ -->
+  <section class="menu-hero">
+    <div class="menu-hero-bg"></div>
+    <span class="menu-hero-kanji" aria-hidden="true">食</span>
+    <div class="menu-hero-content">
+      <p class="hero-pre">· La carta ·</p>
+      <h1 class="hero-title">Nuestro Menú</h1>
+      <p class="hero-subtitle">メニュー</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ MENU CONTENT ═══════════ -->
+  <main class="menu-main">
+
+    <!-- CATEGORÍA: NIGIRIS -->
+    <section class="menu-category" id="nigiris">
+      <div class="cat-header">
+        <div class="cat-header-left">
+          <span class="cat-number">01</span>
+          <div>
+            <h2 class="cat-title">Nigiris</h2>
+            <p class="cat-jp">握り寿司</p>
+          </div>
+        </div>
+        <p class="cat-desc">Arroz de grano corto prensado a mano, coronado con el mejor pescado de temporada.</p>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Nigiri de Atún</span>
+              <span class="item-jp">まぐろ握り</span>
+            </div>
+            <p class="item-desc">Bluefin tuna, shoyu reducido, wasabi fresco</p>
+          </div>
+          <span class="item-price">$4.50</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Nigiri de Salmón</span>
+              <span class="item-jp">サーモン握り</span>
+            </div>
+            <p class="item-desc">Salmón atlántico, ralladura de yuzu, sal marina</p>
+          </div>
+          <span class="item-price">$4.00</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Nigiri de Hamachi</span>
+              <span class="item-jp">はまち握り</span>
+            </div>
+            <p class="item-desc">Pez limón japonés, cebollín, jalapeño tatemado</p>
+          </div>
+          <span class="item-price">$5.00</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Nigiri de Pulpo</span>
+              <span class="item-jp">タコ握り</span>
+            </div>
+            <p class="item-desc">Tako confitado, aceite de sésamo negro, micro shiso</p>
+          </div>
+          <span class="item-price">$4.50</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Nigiri de Erizo</span>
+              <span class="item-jp">うに握り</span>
+            </div>
+            <p class="item-desc">Uni premium, alga nori tostada, flor de sal</p>
+          </div>
+          <span class="item-price">$9.00</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Nigiri de Anguila</span>
+              <span class="item-jp">うなぎ握り</span>
+            </div>
+            <p class="item-desc">Unagi glaseado con tare casero, ajonjolí dorado</p>
+          </div>
+          <span class="item-price">$6.00</span>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="menu-divider"><span>·</span></div>
+
+    <!-- CATEGORÍA: ROLLS -->
+    <section class="menu-category" id="rolls">
+      <div class="cat-header">
+        <div class="cat-header-left">
+          <span class="cat-number">02</span>
+          <div>
+            <h2 class="cat-title">Rolls</h2>
+            <p class="cat-jp">巻き寿司</p>
+          </div>
+        </div>
+        <p class="cat-desc">Creaciones propias de la familia Nakamura. Técnica japonesa, sabores que trascienden.</p>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Tsukimi Roll</span>
+              <span class="item-jp">月見ロール</span>
+            </div>
+            <p class="item-desc">Salmón, aguacate, queso crema, salsa de la casa</p>
+          </div>
+          <span class="item-price">$16.00</span>
+        </div>
+
+        <div class="menu-item featured">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Osaka Night</span>
+              <span class="item-jp">大阪の夜</span>
+            </div>
+            <p class="item-desc">Atún, mango, sriracha, tempura crunch, tobiko negro</p>
+          </div>
+          <div class="item-price-wrap">
+            <span class="item-badge">Chef's pick</span>
+            <span class="item-price">$18.00</span>
+          </div>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Tempura Ebi</span>
+              <span class="item-jp">天ぷら海老</span>
+            </div>
+            <p class="item-desc">Camarón tempura, pepino, salsa ponzu, sesame</p>
+          </div>
+          <span class="item-price">$15.00</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Dragon Roll</span>
+              <span class="item-jp">ドラゴンロール</span>
+            </div>
+            <p class="item-desc">Anguila glaseada, aguacate en escamas, salsa eel</p>
+          </div>
+          <span class="item-price">$19.00</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Vegetal Zen</span>
+              <span class="item-jp">野菜の禅</span>
+            </div>
+            <p class="item-desc">Pepino, zanahoria, shiitake, aguacate, aceite de trufa</p>
+          </div>
+          <span class="item-price">$13.00</span>
+        </div>
+
+        <div class="menu-item featured">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Moonfire</span>
+              <span class="item-jp">月の炎</span>
+            </div>
+            <p class="item-desc">Hamachi, chile habanero, tobiko naranja, mayo de yuzu</p>
+          </div>
+          <div class="item-price-wrap">
+            <span class="item-badge">Spicy</span>
+            <span class="item-price">$17.00</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="menu-divider"><span>·</span></div>
+
+    <!-- CATEGORÍA: SASHIMI -->
+    <section class="menu-category" id="sashimi">
+      <div class="cat-header">
+        <div class="cat-header-left">
+          <span class="cat-number">03</span>
+          <div>
+            <h2 class="cat-title">Sashimi</h2>
+            <p class="cat-jp">刺身</p>
+          </div>
+        </div>
+        <p class="cat-desc">Cortes puros. Sin arroz, sin distracciones. Solo el pescado en su mejor expresión.</p>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Sashimi de Atún</span>
+              <span class="item-jp">まぐろ刺身</span>
+            </div>
+            <p class="item-desc">5 cortes · Bluefin, shoyu artesanal, wasabi rallado</p>
+          </div>
+          <span class="item-price">$19.00</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Sashimi de Salmón</span>
+              <span class="item-jp">サーモン刺身</span>
+            </div>
+            <p class="item-desc">5 cortes · Salmón noruego, yuzu kosho, daikon rallado</p>
+          </div>
+          <span class="item-price">$17.00</span>
+        </div>
+
+        <div class="menu-item featured">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Omakase del Chef</span>
+              <span class="item-jp">おまかせ</span>
+            </div>
+            <p class="item-desc">Selección diaria del chef · 10 cortes de lo mejor del día</p>
+          </div>
+          <div class="item-price-wrap">
+            <span class="item-badge">Premium</span>
+            <span class="item-price">$45.00</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="menu-divider"><span>·</span></div>
+
+    <!-- CATEGORÍA: BEBIDAS -->
+    <section class="menu-category" id="bebidas">
+      <div class="cat-header">
+        <div class="cat-header-left">
+          <span class="cat-number">04</span>
+          <div>
+            <h2 class="cat-title">Bebidas</h2>
+            <p class="cat-jp">飲み物</p>
+          </div>
+        </div>
+        <p class="cat-desc">Sake artesanal, tés de origen y maridajes seleccionados por Aiko Nakamura.</p>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Sake Junmai</span>
+              <span class="item-jp">純米酒</span>
+            </div>
+            <p class="item-desc">Copa · Notas de arroz, sutil dulzor, final limpio</p>
+          </div>
+          <span class="item-price">$9.00</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Té Matcha Ceremonial</span>
+              <span class="item-jp">抹茶</span>
+            </div>
+            <p class="item-desc">Preparado al momento, estilo usucha</p>
+          </div>
+          <span class="item-price">$6.00</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Umeshu</span>
+              <span class="item-jp">梅酒</span>
+            </div>
+            <p class="item-desc">Vino de ciruela japonesa, servido en roca</p>
+          </div>
+          <span class="item-price">$8.00</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <div class="item-names">
+              <span class="item-name">Agua con Yuzu</span>
+              <span class="item-jp">柚子水</span>
+            </div>
+            <p class="item-desc">Agua mineral, yuzu fresco, jengibre, shiso</p>
+          </div>
+          <span class="item-price">$4.00</span>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ SCROLL GALLERY ═══════════ -->
+  <section class="gallery-section">
+    <div class="gallery-track" id="galleryTrack">
+      <div class="gallery-slide">
+        <img src="https://images.unsplash.com/photo-1559410545-0bdcd187e0a6?w=800&q=80&fit=crop" alt="Atún fresco" loading="lazy" />
+        <div class="gallery-caption">
+          <span class="gcap-main">Atún Bluefin</span>
+          <span class="gcap-jp">本マグロ</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=800&q=80&fit=crop" alt="Salmón fresco" loading="lazy" />
+        <div class="gallery-caption">
+          <span class="gcap-main">Salmón Atlántico</span>
+          <span class="gcap-jp">大西洋サーモン</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="https://images.unsplash.com/photo-1562802378-063ec186a863?w=800&q=80&fit=crop" alt="Sushi nigiri" loading="lazy" />
+        <div class="gallery-caption">
+          <span class="gcap-main">Nigiris de Temporada</span>
+          <span class="gcap-jp">季節の握り</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=800&q=80&fit=crop" alt="Wasabi fresco" loading="lazy" />
+        <div class="gallery-caption">
+          <span class="gcap-main">Wasabi Fresco</span>
+          <span class="gcap-jp">生わさび</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=800&q=80&fit=crop" alt="Omakase" loading="lazy" />
+        <div class="gallery-caption">
+          <span class="gcap-main">Omakase del Chef</span>
+          <span class="gcap-jp">おまかせ</span>
+        </div>
+      </div>
+      <div class="gallery-slide">
+        <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=80&fit=crop" alt="Sake artesanal" loading="lazy" />
+        <div class="gallery-caption">
+          <span class="gcap-main">Sake Artesanal</span>
+          <span class="gcap-jp">職人の酒</span>
+        </div>
+      </div>
+    </div>
+    <!-- Drag hint arrows -->
+    <button class="gallery-arrow gallery-arrow--left" id="galleryLeft" aria-label="Anterior">&#8592;</button>
+    <button class="gallery-arrow gallery-arrow--right" id="galleryRight" aria-label="Siguiente">&#8594;</button>
+  </section>
+
+  <!-- ═══════════ GALLERY TAGLINE ═══════════ -->
+  <section class="gallery-tagline">
+    <div class="tagline-inner">
+      <p class="tl-main">Todo nuestro menú es de calidad sin concesiones.</p>
+      <p class="tl-jp">品質に妥協なし — 私たちのメニューのすべて</p>
+      <p class="tl-sub">Cada ingrediente es seleccionado a mano por Kenji Nakamura antes del amanecer.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Tsukimi</p>
+        <p class="footer-jp">月見</p>
+        <p class="footer-frase">"Donde la luna se refleja en el arroz."</p>
+      </div>
+      <div class="footer-links">
+        <p class="footer-links-title">Navegación</p>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="prensa.html">Prensa</a></li>
+          <li><a href="playlist.html">Playlist</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-links-title">Encuéntranos</p>
+        <p>Calle Sakura #47, Centro</p>
+        <p>Lun–Dom: 12:00 – 23:00</p>
+        <p>+57 310 000 0000</p>
+        <div class="footer-socials">
+          <a href="#">IG</a>
+          <a href="#">TK</a>
+          <a href="#">FB</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Tsukimi · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

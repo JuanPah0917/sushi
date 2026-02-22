@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prensa · Tsukimi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Tsukimi</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="prensa.html" class="active">Prensa</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-island" id="mobileIsland">
+      <button class="island-close" id="islandClose">✕</button>
+      <ul class="island-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="press-hero">
+    <div class="press-hero-bg"></div>
+    <span class="press-hero-kanji" aria-hidden="true">声</span>
+    <div class="press-hero-content">
+      <p class="hero-pre">· Lo que dicen de nosotros ·</p>
+      <h1 class="hero-title">Prensa</h1>
+      <p class="hero-subtitle">プレス</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ FEATURED QUOTE ═══════════ -->
+  <section class="press-featured">
+    <div class="press-featured-inner">
+      <div class="pf-label">
+        <span class="pf-label-line"></span>
+        <span class="pf-label-text">Destacado</span>
+        <span class="pf-label-line"></span>
+      </div>
+      <blockquote class="pf-quote">
+        "Tsukimi no imita la cultura japonesa — la vive. Cada corte, cada grano de arroz, cada silencio entre bocados habla de un respeto que pocos restaurantes en la ciudad se han tomado la molestia de cultivar."
+      </blockquote>
+      <p class="pf-quote-jp">「月見は日本文化を模倣するのではなく、それを生きている」</p>
+      <div class="pf-source">
+        <span class="pf-pub">El Espectador Gastronómico</span>
+        <span class="pf-dot">·</span>
+        <span class="pf-date">Marzo 2024</span>
+        <span class="pf-stars">★★★★★</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PRESS GRID ═══════════ -->
+  <section class="press-grid-section">
+    <div class="press-grid">
+
+      <!-- Card 1 -->
+      <article class="press-card press-card--large">
+        <div class="pc-top">
+          <span class="pc-pub">Revista Gourmet Urbano</span>
+          <span class="pc-date">Febrero 2024</span>
+        </div>
+        <h2 class="pc-headline">
+          "El mejor sushi que hemos probado fuera de Japón"
+        </h2>
+        <p class="pc-headline-jp">日本以外で食べた最高の寿司</p>
+        <p class="pc-body">
+          El omakase de Tsukimi es una declaración de principios. Kenji Nakamura no pregunta qué quieres — te lleva a donde él sabe que debes ir. Y casi siempre tiene razón. Una experiencia que recomendamos sin reservas.
+        </p>
+        <div class="pc-footer">
+          <div class="pc-rating">
+            <span class="pc-stars">★★★★★</span>
+            <span class="pc-score">9.4 / 10</span>
+          </div>
+          <span class="pc-tag">Reseña completa</span>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="press-card">
+        <div class="pc-top">
+          <span class="pc-pub">Time Out Colombia</span>
+          <span class="pc-date">Enero 2024</span>
+        </div>
+        <h2 class="pc-headline">
+          "Top 10 restaurantes del año"
+        </h2>
+        <p class="pc-headline-jp">今年のレストラントップ10</p>
+        <p class="pc-body">
+          Entre más de 200 aperturas evaluadas, Tsukimi se posiciona en el puesto #3. Su autenticidad y la calidad constante del producto lo separan de la competencia.
+        </p>
+        <div class="pc-footer">
+          <div class="pc-rating">
+            <span class="pc-stars">★★★★★</span>
+            <span class="pc-score">#3 del año</span>
+          </div>
+          <span class="pc-tag">Listado anual</span>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="press-card">
+        <div class="pc-top">
+          <span class="pc-pub">La Barra Magazine</span>
+          <span class="pc-date">Diciembre 2023</span>
+        </div>
+        <h2 class="pc-headline">
+          "Apertura del año en cocina asiática"
+        </h2>
+        <p class="pc-headline-jp">アジア料理の今年のオープニング</p>
+        <p class="pc-body">
+          La industria habló: Tsukimi ganó el premio a la mejor apertura en categoría cocina asiática. Un reconocimiento que llegó antes de cumplir su primer año.
+        </p>
+        <div class="pc-footer">
+          <div class="pc-rating">
+            <span class="pc-stars">★★★★★</span>
+            <span class="pc-score">Premio 2023</span>
+          </div>
+          <span class="pc-tag">Premios La Barra</span>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="press-card">
+        <div class="pc-top">
+          <span class="pc-pub">El País — Cultura y Vida</span>
+          <span class="pc-date">Noviembre 2023</span>
+        </div>
+        <h2 class="pc-headline">
+          "Una familia, una historia, un plato"
+        </h2>
+        <p class="pc-headline-jp">一家族、一つの物語、一皿</p>
+        <p class="pc-body">
+          Un perfil humano sobre los Nakamura. De Osaka a esta ciudad, cómo dos cocineros convirtieron su nostalgia en el restaurante más comentado del semestre.
+        </p>
+        <div class="pc-footer">
+          <div class="pc-rating">
+            <span class="pc-stars">★★★★☆</span>
+            <span class="pc-score">Perfil especial</span>
+          </div>
+          <span class="pc-tag">Entrevista</span>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="press-card">
+        <div class="pc-top">
+          <span class="pc-pub">Bocado Digital</span>
+          <span class="pc-date">Octubre 2023</span>
+        </div>
+        <h2 class="pc-headline">
+          "El omakase que cambia tu forma de comer sushi"
+        </h2>
+        <p class="pc-headline-jp">寿司の食べ方を変えるおまかせ</p>
+        <p class="pc-body">
+          No hay carta. No hay elección. Solo confianza. Y esa confianza, depositada en Kenji, se convierte en una de las experiencias gastronómicas más memorables del año.
+        </p>
+        <div class="pc-footer">
+          <div class="pc-rating">
+            <span class="pc-stars">★★★★★</span>
+            <span class="pc-score">Must visit</span>
+          </div>
+          <span class="pc-tag">Reseña</span>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="press-card">
+        <div class="pc-top">
+          <span class="pc-pub">Foodie Report LAT</span>
+          <span class="pc-date">Septiembre 2023</span>
+        </div>
+        <h2 class="pc-headline">
+          "Ingredientes que vienen directo del mercado de Tokio"
+        </h2>
+        <p class="pc-headline-jp">東京市場から直接届く食材</p>
+        <p class="pc-body">
+          Una investigación sobre la cadena de suministro de Tsukimi reveló que varios de sus ingredientes son importados directamente de Japón. Una apuesta que el paladar agradece.
+        </p>
+        <div class="pc-footer">
+          <div class="pc-rating">
+            <span class="pc-stars">★★★★★</span>
+            <span class="pc-score">Reportaje</span>
+          </div>
+          <span class="pc-tag">Investigación</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ MENTIONS TICKER ═══════════ -->
+  <section class="press-ticker">
+    <div class="ticker-track">
+      <span>Gourmet Urbano</span><span class="ticker-sep">月</span>
+      <span>Time Out Colombia</span><span class="ticker-sep">見</span>
+      <span>La Barra Magazine</span><span class="ticker-sep">月</span>
+      <span>El País</span><span class="ticker-sep">見</span>
+      <span>Bocado Digital</span><span class="ticker-sep">月</span>
+      <span>Foodie Report LAT</span><span class="ticker-sep">見</span>
+      <span>Revista Sabores</span><span class="ticker-sep">月</span>
+      <span>El Espectador</span><span class="ticker-sep">見</span>
+      <!-- duplicate for seamless loop -->
+      <span>Gourmet Urbano</span><span class="ticker-sep">月</span>
+      <span>Time Out Colombia</span><span class="ticker-sep">見</span>
+      <span>La Barra Magazine</span><span class="ticker-sep">月</span>
+      <span>El País</span><span class="ticker-sep">見</span>
+      <span>Bocado Digital</span><span class="ticker-sep">月</span>
+      <span>Foodie Report LAT</span><span class="ticker-sep">見</span>
+      <span>Revista Sabores</span><span class="ticker-sep">月</span>
+      <span>El Espectador</span><span class="ticker-sep">見</span>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Tsukimi</p>
+        <p class="footer-jp">月見</p>
+        <p class="footer-frase">"Donde la luna se refleja en el arroz."</p>
+      </div>
+      <div class="footer-links">
+        <p class="footer-links-title">Navegación</p>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="prensa.html">Prensa</a></li>
+          <li><a href="playlist.html">Playlist</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-links-title">Encuéntranos</p>
+        <p>Calle Sakura #47, Centro</p>
+        <p>Lun–Dom: 12:00 – 23:00</p>
+        <p>+57 310 000 0000</p>
+        <div class="footer-socials">
+          <a href="#">IG</a>
+          <a href="#">TK</a>
+          <a href="#">FB</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Tsukimi · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
